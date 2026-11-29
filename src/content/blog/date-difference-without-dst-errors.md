@@ -12,7 +12,7 @@ excerpt: "Count whole calendar days between dates, avoid daylight-saving pitfall
 featuredImage: "/blog/illustrations/date-difference-without-dst-errors.svg"
 imageAlt: "Visual walkthrough for count days between dates without daylight-saving errors: March 7, March 9, then 2 calendar days."
 imageCaption: "Calendar-day subtraction should not depend on local clock changes."
-draft: true
+draft: false
 aiAssisted: true
 curatedSeries: true
 ---
