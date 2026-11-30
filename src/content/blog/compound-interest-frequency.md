@@ -12,7 +12,7 @@ excerpt: "Compare annual and more frequent compounding, with a $1,000 example an
 featuredImage: "/blog/illustrations/compound-interest-frequency.svg"
 imageAlt: "Visual walkthrough for compound interest: annual vs monthly compounding: Principal: $1,000, 5% for 2 years, then Annual: $1,102.50."
 imageCaption: "How often interest compounds changes the outcome, even with the same annual rate."
-draft: true
+draft: false
 aiAssisted: true
 curatedSeries: true
 ---
