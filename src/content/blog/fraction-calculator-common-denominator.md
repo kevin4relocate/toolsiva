@@ -2,8 +2,8 @@
 title: "Add Fractions with Unlike Denominators Step by Step"
 description: "Add fractions with unlike denominators using 1/2 plus 1/3, and understand why dividing by zero is invalid."
 slug: "fraction-calculator-common-denominator"
-publishedDate: 2026-12-01
-updatedDate: 2026-12-01
+publishedDate: 2026-12-04
+updatedDate: 2026-12-04
 author: "Toolsiva Editorial"
 primaryTool: "Fraction Calculator"
 primaryToolPath: "/tools/calculator/fraction-calculator/"
@@ -12,7 +12,7 @@ excerpt: "Add fractions with unlike denominators using 1/2 plus 1/3, and underst
 featuredImage: "/blog/illustrations/fraction-calculator-common-denominator.svg"
 imageAlt: "Visual walkthrough for add fractions with unlike denominators step by step: 1/2 + 1/3, Common sixths, then 5/6."
 imageCaption: "Equivalent denominators show why one half plus one third equals five sixths."
-draft: true
+draft: false
 aiAssisted: true
 curatedSeries: true
 ---
