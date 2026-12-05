@@ -2,8 +2,8 @@
 title: "GCD vs LCM: Which Number Do You Actually Need?"
 description: "Decide when to use greatest common divisor versus least common multiple, with the 12,18,30 example."
 slug: "gcd-lcm-when-to-use"
-publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+publishedDate: 2026-12-05
+updatedDate: 2026-12-05
 author: "Toolsiva Editorial"
 primaryTool: "GCD and LCM Calculator"
 primaryToolPath: "/tools/calculator/gcd-lcm-calculator/"
@@ -12,7 +12,7 @@ excerpt: "Decide when to use greatest common divisor versus least common multipl
 featuredImage: "/blog/illustrations/gcd-lcm-when-to-use.svg"
 imageAlt: "Visual walkthrough for gcd vs lcm: which number do you actually need?: 12 · 18 · 30, GCD = 6, then LCM = 180."
 imageCaption: "Use GCD to divide evenly; LCM to align repeating intervals."
-draft: true
+draft: false
 aiAssisted: true
 curatedSeries: true
 ---
