@@ -2,8 +2,8 @@
 title: "Calculate Running Pace per Kilometer and Convert to Speed"
 description: "Calculate running pace and average speed from five kilometres in thirty minutes, and avoid minute-rounding errors."
 slug: "running-pace-per-km"
-publishedDate: 2026-12-03
-updatedDate: 2026-12-03
+publishedDate: 2026-12-06
+updatedDate: 2026-12-06
 author: "Toolsiva Editorial"
 primaryTool: "Pace Calculator"
 primaryToolPath: "/tools/calculator/pace-calculator/"
@@ -12,7 +12,7 @@ excerpt: "Calculate running pace and average speed from five kilometres in thirt
 featuredImage: "/blog/illustrations/running-pace-per-km.svg"
 imageAlt: "Visual walkthrough for calculate running pace per kilometer and convert to speed: 5 km, 30 minutes, then 6:00 min/km."
 imageCaption: "Speed and pace are reciprocal descriptions of the same steady average."
-draft: true
+draft: false
 aiAssisted: true
 curatedSeries: true
 ---
