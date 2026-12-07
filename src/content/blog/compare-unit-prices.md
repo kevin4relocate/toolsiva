@@ -2,8 +2,8 @@
 title: "Compare Package Prices by Unit, Not Sticker Price"
 description: "Compare two packages using cost per gram rather than sticker price, with a 300g versus 500g example."
 slug: "compare-unit-prices"
-publishedDate: 2026-12-04
-updatedDate: 2026-12-04
+publishedDate: 2026-12-07
+updatedDate: 2026-12-07
 author: "Toolsiva Editorial"
 primaryTool: "Unit Price Calculator"
 primaryToolPath: "/tools/calculator/unit-price-calculator/"
@@ -12,7 +12,7 @@ excerpt: "Compare two packages using cost per gram rather than sticker price, wi
 featuredImage: "/blog/illustrations/compare-unit-prices.svg"
 imageAlt: "Visual walkthrough for compare package prices by unit, not sticker price: 300 g for $3, 500 g for $4, then Larger pack wins."
 imageCaption: "A cheaper package is not always the cheaper price per unit."
-draft: true
+draft: false
 aiAssisted: true
 curatedSeries: true
 ---
