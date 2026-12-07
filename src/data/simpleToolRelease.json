@@ -31,7 +31,17 @@
     "bill-split-calculator",
     "break-even-calculator",
     "hourly-to-salary-calculator",
-    "salary-to-hourly-calculator"
+    "salary-to-hourly-calculator",
+    "freelance-rate-calculator",
+    "savings-goal-calculator",
+    "inflation-calculator",
+    "add-days-to-date",
+    "subtract-days-from-date",
+    "week-number-calculator",
+    "countdown-calculator",
+    "time-addition-calculator",
+    "time-subtraction-calculator",
+    "iso-date-converter"
   ],
   "history": [
     {
@@ -77,6 +87,21 @@
         "break-even-calculator",
         "hourly-to-salary-calculator",
         "salary-to-hourly-calculator"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "slugs": [
+        "freelance-rate-calculator",
+        "savings-goal-calculator",
+        "inflation-calculator",
+        "add-days-to-date",
+        "subtract-days-from-date",
+        "week-number-calculator",
+        "countdown-calculator",
+        "time-addition-calculator",
+        "time-subtraction-calculator",
+        "iso-date-converter"
       ]
     }
   ],
