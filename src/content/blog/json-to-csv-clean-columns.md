@@ -2,8 +2,8 @@
 title: "Convert JSON to CSV Without Losing Track of Column Names"
 description: "Convert an array of JSON objects to CSV, inspect headers and missing cells, and understand why nested data needs extra review."
 slug: "json-to-csv-clean-columns"
-publishedDate: 2026-12-05
-updatedDate: 2026-12-05
+publishedDate: 2026-12-08
+updatedDate: 2026-12-08
 author: "Toolsiva Editorial"
 primaryTool: "JSON to CSV"
 primaryToolPath: "/tools/developer/json-to-csv/"
@@ -12,7 +12,7 @@ excerpt: "Convert an array of JSON objects to CSV, inspect headers and missing c
 featuredImage: "/blog/illustrations/json-to-csv-clean-columns.svg"
 imageAlt: "Visual walkthrough for convert json to csv without losing track of column names: Object array, Union of keys, then CSV columns."
 imageCaption: "Check column alignment and nested values before using CSV in a spreadsheet."
-draft: true
+draft: false
 aiAssisted: true
 curatedSeries: true
 ---
