@@ -2,8 +2,8 @@
 title: "URL Encoding Explained with Spaces and Ampersands"
 description: "Understand percent-encoding for URL query values, including spaces and ampersands, without accidentally encoding a whole URL."
 slug: "url-encode-special-characters"
-publishedDate: 2026-12-06
-updatedDate: 2026-12-06
+publishedDate: 2026-12-09
+updatedDate: 2026-12-09
 author: "Toolsiva Editorial"
 primaryTool: "URL Encode"
 primaryToolPath: "/tools/developer/url-encode/"
@@ -12,7 +12,7 @@ excerpt: "Understand percent-encoding for URL query values, including spaces and
 featuredImage: "/blog/illustrations/url-encode-special-characters.svg"
 imageAlt: "Visual walkthrough for url encoding explained with spaces and ampersands: red shoes & bags, Encode component, then Safe query value."
 imageCaption: "Encode values separately so special characters do not change URL structure."
-draft: true
+draft: false
 aiAssisted: true
 curatedSeries: true
 ---
