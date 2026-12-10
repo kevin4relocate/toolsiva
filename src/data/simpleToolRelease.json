@@ -41,7 +41,17 @@
     "countdown-calculator",
     "time-addition-calculator",
     "time-subtraction-calculator",
-    "iso-date-converter"
+    "iso-date-converter",
+    "business-days-calculator",
+    "timezone-offset-calculator",
+    "calendar-generator",
+    "work-hours-calculator",
+    "number-base-converter",
+    "roman-numeral-converter",
+    "unicode-escape-converter",
+    "md5-checksum-generator",
+    "meta-title-length-checker",
+    "meta-description-length-checker"
   ],
   "history": [
     {
@@ -102,6 +112,21 @@
         "time-addition-calculator",
         "time-subtraction-calculator",
         "iso-date-converter"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "slugs": [
+        "business-days-calculator",
+        "timezone-offset-calculator",
+        "calendar-generator",
+        "work-hours-calculator",
+        "number-base-converter",
+        "roman-numeral-converter",
+        "unicode-escape-converter",
+        "md5-checksum-generator",
+        "meta-title-length-checker",
+        "meta-description-length-checker"
       ]
     }
   ],
