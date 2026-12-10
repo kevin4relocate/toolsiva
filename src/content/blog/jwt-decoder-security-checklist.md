@@ -2,8 +2,8 @@
 title: "Read a JWT Header and Payload Without Trusting Its Claims"
 description: "Inspect JWT header and payload claims without confusing Base64URL decoding with signature validation or authorization."
 slug: "jwt-decoder-security-checklist"
-publishedDate: 2026-12-07
-updatedDate: 2026-12-07
+publishedDate: 2026-12-10
+updatedDate: 2026-12-10
 author: "Toolsiva Editorial"
 primaryTool: "JWT Decoder"
 primaryToolPath: "/tools/developer/jwt-decoder/"
@@ -12,7 +12,7 @@ excerpt: "Inspect JWT header and payload claims without confusing Base64URL deco
 featuredImage: "/blog/illustrations/jwt-decoder-security-checklist.svg"
 imageAlt: "Visual walkthrough for read a jwt header and payload without trusting its claims: Header segment, Payload segment, then Verify elsewhere."
 imageCaption: "A readable JWT payload is not proof of signature validity or authenticity."
-draft: true
+draft: false
 aiAssisted: true
 curatedSeries: true
 ---
