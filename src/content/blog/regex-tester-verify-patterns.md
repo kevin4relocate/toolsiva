@@ -2,8 +2,8 @@
 title: "Test Regular Expressions Using Small Controlled Examples"
 description: "Learn to test regular-expression patterns against known samples, inspect matches and avoid costly untrusted expressions."
 slug: "regex-tester-verify-patterns"
-publishedDate: 2026-12-08
-updatedDate: 2026-12-08
+publishedDate: 2026-12-12
+updatedDate: 2026-12-12
 author: "Toolsiva Editorial"
 primaryTool: "Regex Tester"
 primaryToolPath: "/tools/developer/regex-tester/"
@@ -12,7 +12,7 @@ excerpt: "Learn to test regular-expression patterns against known samples, inspe
 featuredImage: "/blog/illustrations/regex-tester-verify-patterns.svg"
 imageAlt: "Visual walkthrough for test regular expressions using small controlled examples: Sample text, Pattern: \\d+, then Check matches."
 imageCaption: "Regex testing helps inspect behavior but does not make untrusted patterns safe."
-draft: true
+draft: false
 aiAssisted: true
 curatedSeries: true
 ---
