@@ -2,8 +2,8 @@
 title: "Base64 Encoding Is Not Encryption: A Practical Example"
 description: "See why encoding Hi as SGk= is reversible and should never be mistaken for encryption or secure storage."
 slug: "base64-encode-vs-encryption"
-publishedDate: 2026-12-09
-updatedDate: 2026-12-09
+publishedDate: 2026-12-13
+updatedDate: 2026-12-13
 author: "Toolsiva Editorial"
 primaryTool: "Base64 Encode"
 primaryToolPath: "/tools/developer/base64-encode/"
@@ -12,7 +12,7 @@ excerpt: "See why encoding Hi as SGk= is reversible and should never be mistaken
 featuredImage: "/blog/illustrations/base64-encode-vs-encryption.svg"
 imageAlt: "Visual walkthrough for base64 encoding is not encryption: a practical example: Plain text: Hi, Encode bytes, then SGk=."
 imageCaption: "Base64 is a reversible text representation; it does not keep secrets confidential."
-draft: true
+draft: false
 aiAssisted: true
 curatedSeries: true
 ---
