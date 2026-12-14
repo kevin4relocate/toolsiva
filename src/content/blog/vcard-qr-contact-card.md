@@ -2,8 +2,8 @@
 title: "Create a vCard QR Code for a Contact Card"
 description: "Create a contact-card QR using vCard 3.0 and test how names, phone numbers and organizations appear on a phone."
 slug: "vcard-qr-contact-card"
-publishedDate: 2026-12-10
-updatedDate: 2026-12-10
+publishedDate: 2026-12-14
+updatedDate: 2026-12-14
 author: "Toolsiva Editorial"
 primaryTool: "vCard QR Code Generator"
 primaryToolPath: "/tools/qr/qr-vcard-generator/"
@@ -12,7 +12,7 @@ excerpt: "Create a contact-card QR using vCard 3.0 and test how names, phone num
 featuredImage: "/blog/illustrations/vcard-qr-contact-card.svg"
 imageAlt: "Visual walkthrough for create a vcard qr code for a contact card: Name, Phone + email, then Import contact."
 imageCaption: "A vCard encodes contact details that a compatible scanner can offer to save."
-draft: true
+draft: false
 aiAssisted: true
 curatedSeries: true
 ---
