@@ -2,8 +2,8 @@
 title: "Make a Calendar Event QR Code with Correct Start and End Times"
 description: "Create a calendar QR with a valid title, start and end time, understand floating local times, and test real calendar import."
 slug: "calendar-event-qr-code"
-publishedDate: 2026-12-11
-updatedDate: 2026-12-11
+publishedDate: 2026-12-16
+updatedDate: 2026-12-16
 author: "Toolsiva Editorial"
 primaryTool: "Event QR Code Generator"
 primaryToolPath: "/tools/qr/qr-event-generator/"
@@ -12,7 +12,7 @@ excerpt: "Create a calendar QR with a valid title, start and end time, understan
 featuredImage: "/blog/illustrations/calendar-event-qr-code.svg"
 imageAlt: "Visual walkthrough for make a calendar event qr code with correct start and end times: Start: 10:00, End: 11:00, then Add event."
 imageCaption: "Event QR codes need valid time order and can use the scanning device's local time."
-draft: true
+draft: false
 aiAssisted: true
 curatedSeries: true
 ---
