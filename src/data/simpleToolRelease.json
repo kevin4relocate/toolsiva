@@ -51,7 +51,17 @@
     "unicode-escape-converter",
     "md5-checksum-generator",
     "meta-title-length-checker",
-    "meta-description-length-checker"
+    "meta-description-length-checker",
+    "meta-tag-generator",
+    "open-graph-generator",
+    "open-graph-preview",
+    "twitter-card-generator",
+    "canonical-url-generator",
+    "hreflang-tag-generator",
+    "keyword-density-checker",
+    "heading-structure-checker",
+    "robots-txt-generator",
+    "robots-txt-tester"
   ],
   "history": [
     {
@@ -127,6 +137,21 @@
         "md5-checksum-generator",
         "meta-title-length-checker",
         "meta-description-length-checker"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slugs": [
+        "meta-tag-generator",
+        "open-graph-generator",
+        "open-graph-preview",
+        "twitter-card-generator",
+        "canonical-url-generator",
+        "hreflang-tag-generator",
+        "keyword-density-checker",
+        "heading-structure-checker",
+        "robots-txt-generator",
+        "robots-txt-tester"
       ]
     }
   ],
