@@ -2,8 +2,8 @@
 title: "Create a Location QR Code from Latitude and Longitude"
 description: "Make a location QR from latitude and longitude, check geographic ranges and understand that map-app support varies."
 slug: "location-qr-coordinates"
-publishedDate: 2026-12-12
-updatedDate: 2026-12-12
+publishedDate: 2026-12-17
+updatedDate: 2026-12-17
 author: "Toolsiva Editorial"
 primaryTool: "Location QR Code Generator"
 primaryToolPath: "/tools/qr/qr-location-generator/"
@@ -12,7 +12,7 @@ excerpt: "Make a location QR from latitude and longitude, check geographic range
 featuredImage: "/blog/illustrations/location-qr-coordinates.svg"
 imageAlt: "Visual walkthrough for create a location qr code from latitude and longitude: Latitude, Longitude, then Open maps."
 imageCaption: "Coordinates identify positions; scanners may choose different map applications."
-draft: true
+draft: false
 aiAssisted: true
 curatedSeries: true
 ---
