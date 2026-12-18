@@ -2,8 +2,8 @@
 title: "Remove Duplicate Lines While Preserving Important Order"
 description: "Clean repeated list entries without losing important order, inspect whitespace and decide whether repeated rows are intentional."
 slug: "remove-duplicate-lines-clean-list"
-publishedDate: 2026-12-13
-updatedDate: 2026-12-13
+publishedDate: 2026-12-18
+updatedDate: 2026-12-18
 author: "Toolsiva Editorial"
 primaryTool: "Remove Duplicate Lines"
 primaryToolPath: "/tools/text/remove-duplicate-lines/"
@@ -12,7 +12,7 @@ excerpt: "Clean repeated list entries without losing important order, inspect wh
 featuredImage: "/blog/illustrations/remove-duplicate-lines-clean-list.svg"
 imageAlt: "Visual walkthrough for remove duplicate lines while preserving important order: alpha · beta · alpha, Remove duplicate, then alpha · beta."
 imageCaption: "Deduplicating lines can simplify lists but may remove intentional repeats."
-draft: true
+draft: false
 aiAssisted: true
 curatedSeries: true
 ---
