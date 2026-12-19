@@ -2,8 +2,8 @@
 title: "Review Markdown Tables and Checklists Before Publishing"
 description: "Review Markdown headings, task lists, tables and exports before publishing, with an actionable checklist for documentation writers."
 slug: "markdown-preview-document-checklist"
-publishedDate: 2026-12-14
-updatedDate: 2026-12-14
+publishedDate: 2026-12-19
+updatedDate: 2026-12-19
 author: "Toolsiva Editorial"
 primaryTool: "Markdown Live Preview"
 primaryToolPath: "/tools/developer/markdown-live-preview/"
@@ -12,7 +12,7 @@ excerpt: "Review Markdown headings, task lists, tables and exports before publis
 featuredImage: "/blog/illustrations/markdown-preview-document-checklist.svg"
 imageAlt: "Visual walkthrough for review markdown tables and checklists before publishing: Write source, Live preview, then Export checked copy."
 imageCaption: "Preview headings, checklists and tables before distributing a Markdown document."
-draft: true
+draft: false
 aiAssisted: true
 curatedSeries: true
 ---
