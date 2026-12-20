@@ -2,8 +2,8 @@
 title: "GB vs GiB: Understand Decimal and Binary Storage Units"
 description: "Understand the difference between GB and GiB, with a 1 GiB example and advice for comparing storage labels."
 slug: "gigabyte-gibibyte-conversion"
-publishedDate: 2026-12-15
-updatedDate: 2026-12-15
+publishedDate: 2026-12-20
+updatedDate: 2026-12-20
 author: "Toolsiva Editorial"
 primaryTool: "Data Storage Converter"
 primaryToolPath: "/tools/converter/data-storage-converter/"
@@ -12,7 +12,7 @@ excerpt: "Understand the difference between GB and GiB, with a 1 GiB example and
 featuredImage: "/blog/illustrations/gigabyte-gibibyte-conversion.svg"
 imageAlt: "Visual walkthrough for gb vs gib: understand decimal and binary storage units: 1 GiB, 1,073,741,824 B, then ≈ 1,073.74 MB."
 imageCaption: "Decimal GB and binary GiB use different base multipliers."
-draft: true
+draft: false
 aiAssisted: true
 curatedSeries: true
 ---
