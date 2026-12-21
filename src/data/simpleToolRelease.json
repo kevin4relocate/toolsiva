@@ -61,7 +61,17 @@
     "keyword-density-checker",
     "heading-structure-checker",
     "robots-txt-generator",
-    "robots-txt-tester"
+    "robots-txt-tester",
+    "xml-sitemap-generator",
+    "xml-sitemap-validator",
+    "schema-faq-generator",
+    "schema-breadcrumb-generator",
+    "schema-article-generator",
+    "redirect-rule-generator",
+    "url-parser",
+    "cron-expression-explainer",
+    "json-diff",
+    "yaml-to-json"
   ],
   "history": [
     {
@@ -152,6 +162,21 @@
         "heading-structure-checker",
         "robots-txt-generator",
         "robots-txt-tester"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "slugs": [
+        "xml-sitemap-generator",
+        "xml-sitemap-validator",
+        "schema-faq-generator",
+        "schema-breadcrumb-generator",
+        "schema-article-generator",
+        "redirect-rule-generator",
+        "url-parser",
+        "cron-expression-explainer",
+        "json-diff",
+        "yaml-to-json"
       ]
     }
   ],
