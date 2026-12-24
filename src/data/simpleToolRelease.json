@@ -71,7 +71,17 @@
     "url-parser",
     "cron-expression-explainer",
     "json-diff",
-    "yaml-to-json"
+    "yaml-to-json",
+    "xml-to-json",
+    "html-formatter",
+    "html-minifier",
+    "css-formatter",
+    "css-minifier",
+    "sql-formatter",
+    "sql-minifier",
+    "text-to-html",
+    "javascript-formatter",
+    "javascript-minifier"
   ],
   "history": [
     {
@@ -177,6 +187,21 @@
         "cron-expression-explainer",
         "json-diff",
         "yaml-to-json"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "slugs": [
+        "xml-to-json",
+        "html-formatter",
+        "html-minifier",
+        "css-formatter",
+        "css-minifier",
+        "sql-formatter",
+        "sql-minifier",
+        "text-to-html",
+        "javascript-formatter",
+        "javascript-minifier"
       ]
     }
   ],
